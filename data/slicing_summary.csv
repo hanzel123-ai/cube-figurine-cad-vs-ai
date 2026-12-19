@@ -1,0 +1,7 @@
+case,exit_code,layers,filament_g,estimated_time,estimated_seconds,support_deposited_g
+A_original_back_down,0,446,32.63,3h 23m 40s,12220.0,2.6052797673786867
+A_original_upright,0,461,36.96,3h 47m 52s,13672.0,7.813718023437976
+E04_main_back_down,0,462,32.73,3h 31m 15s,12675.0,4.587061403940133
+E04_main_upright,0,525,35.28,3h 41m 48s,13308.0,7.6462631084082835
+E04_original_back_down,0,466,33.69,3h 37m 15s,13035.0,5.548890319295208
+E04_original_upright,0,525,35.47,3h 42m 32s,13352.0,7.814178201003493

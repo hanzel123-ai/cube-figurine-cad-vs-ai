@@ -1,0 +1,7 @@
+model,state,vertices,used_vertices,triangles,edges,edge_connected_components,largest_component_triangles,boundary_edges,nonmanifold_edges,nonmanifold_vertices,closed_boundary_loops,open_boundary_chains,branched_boundary_groups,euler_characteristic,collapsed_index_faces,zero_area_faces,relative_tiny_area_faces,q_median,q_p05,q_lt_0.1_faces,nonadjacent_intersection_faces,nonadjacent_intersection_pairs,degenerate_faces_excluded_from_intersection_test
+A_Manual,original,2550,2550,5112,7666,1,5112,0,2,4,0,0,0,-4,0,,,,,,,,
+A_Manual,exact_xyz_welded,2550,2550,5112,7666,1,5112,0,2,4,0,0,0,-4,0,0,0,0.5598392575,0.0156745913375,954,2,1,0
+B_Tripo_E04,original,752950,752950,1461843,2214627,166,94534,43725,0,0,166,0,0,166,0,,,,,,,,
+B_Tripo_E04,exact_xyz_welded,731046,731046,1461843,2192888,2,1458908,247,0,0,1,0,0,1,0,0,0,0.746659236679,0.35248620178,91,0,0,0
+E05_LLM,original,1887,1887,3778,5667,1,3778,0,0,0,0,0,0,-2,0,,,,,,,,
+E05_LLM,exact_xyz_welded,1887,1887,3778,5667,1,3778,0,0,0,0,0,0,-2,0,3,3,0.594213243515,0.0484082164822,507,6,3,3

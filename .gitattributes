@@ -1,0 +1,5 @@
+*.blend binary
+*.png binary
+*.jpg binary
+*.obj text eol=lf
+*.mtl text eol=lf

@@ -2,7 +2,7 @@
 
 **从一个实物玩具出发，在 Blender 中手工建出封闭、可打印的 3D 模型；再让 LLM 写出参数化 Python 脚本重建一次，并与 AI 图像转 3D 的结果做定量对比。**
 
-> 课程项目 · CA6119（第 6 组），2026 年 12 月 · [展示视频（YouTube）](https://youtu.be/6vvFgu8dY1M) · [English](README.md)
+> 四人团队项目 · 2026 年 12 月 · [展示视频（YouTube）](https://youtu.be/6vvFgu8dY1M) · [English](README.md)
 
 <p align="center">
   <img src="images/reference_photos/00_overview.jpg" width="48%">

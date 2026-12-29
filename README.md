@@ -2,7 +2,7 @@
 
 **From a physical toy to a watertight, print-ready 3D model — built by hand in Blender, then re-built by an LLM-generated Python script, and benchmarked against an AI image-to-3D pipeline.**
 
-> Course project · CA6119 (Group 6), Dec 2026 · [Presentation video (YouTube)](https://youtu.be/6vvFgu8dY1M) · [中文说明](README.zh-CN.md)
+> Four-person team project · Dec 2026 · [Presentation video (YouTube)](https://youtu.be/6vvFgu8dY1M) · [中文说明](README.zh-CN.md)
 
 <p align="center">
   <img src="images/reference_photos/00_overview.jpg" width="48%" alt="Six reference photos of the physical figurine">
@@ -122,7 +122,7 @@ data/             mesh audit, Hausdorff and slicing results (team analysis)
 
 ## Credits
 
-Group 6, CA6119 — Liu Yuhan, Liu Yaodong, Peng Ruixiang, Wang Mengyuan.
+Team: Liu Yuhan, Liu Yaodong, Peng Ruixiang, Wang Mengyuan.
 **A (Liu Yuhan, me)** — reference photos, manual CAD, merge script, LLM experiment E05, coordination. **B** — Tripo AI experiments. **C** — model comparison, mesh audit, Hausdorff analysis. **D** — DFM review, slicing, slides and video. Figures in `images/team/` and files in `data/` are teammates' work, included for context.
 
 The physical figurine is a commercial product photographed for study purposes only; logos and lettering were intentionally not modeled.
